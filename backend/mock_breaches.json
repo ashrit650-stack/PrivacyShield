@@ -1,0 +1,58 @@
+[
+  {
+    "email_hash": "973dfe463ec85785f5f95af5ba3906eedb2d931c24e69824a89ea65dba4e813b",
+    "source": "Synthetic demo record",
+    "synthetic": true,
+    "platform_name": "Canva (sample)",
+    "domain": "canva.example",
+    "platform_type": "Design Web App",
+    "category": "Design & collaboration",
+    "breach_date": "2023-05-14",
+    "severity": "MEDIUM",
+    "leaked_data": ["Email Address", "Username"],
+    "attack_vector": "Credential stuffing / database dump (simulated)",
+    "dpo_email": "privacy@canva.example"
+  },
+  {
+    "email_hash": "973dfe463ec85785f5f95af5ba3906eedb2d931c24e69824a89ea65dba4e813b",
+    "source": "Synthetic demo record",
+    "synthetic": true,
+    "platform_name": "Apollo.io (sample)",
+    "domain": "apollo.example",
+    "platform_type": "B2B SaaS",
+    "category": "Business software",
+    "breach_date": "2024-01-22",
+    "severity": "HIGH",
+    "leaked_data": ["Email Address", "Password Hash", "Job Title"],
+    "attack_vector": "Third-party database exposure (simulated)",
+    "dpo_email": "privacy@apollo.example"
+  },
+  {
+    "email_hash": "2f6d1e2ea5d76e82904b4d2a134034009508a3ae1af170604a9dd3faaadcb14a",
+    "source": "Synthetic demo record",
+    "synthetic": true,
+    "platform_name": "BigBasket (sample)",
+    "domain": "bigbasket.example",
+    "platform_type": "E-Commerce Mobile App",
+    "category": "Retail",
+    "breach_date": "2023-11-18",
+    "severity": "HIGH",
+    "leaked_data": ["Email Address", "Phone Number", "Delivery Address"],
+    "attack_vector": "Misconfigured cloud storage (simulated)",
+    "dpo_email": "privacy@bigbasket.example"
+  },
+  {
+    "email_hash": "2f6d1e2ea5d76e82904b4d2a134034009508a3ae1af170604a9dd3faaadcb14a",
+    "source": "Synthetic demo record",
+    "synthetic": true,
+    "platform_name": "LinkedIn (sample)",
+    "domain": "linkedin.example",
+    "platform_type": "Professional Social Network",
+    "category": "Social networking",
+    "breach_date": "2024-09-03",
+    "severity": "HIGH",
+    "leaked_data": ["Email Address", "Username", "Password Hash"],
+    "attack_vector": "Credential stuffing / database dump (simulated)",
+    "dpo_email": "privacy@linkedin.example"
+  }
+]
