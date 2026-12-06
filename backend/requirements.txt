@@ -6,3 +6,4 @@ python-multipart
 passlib[bcrypt]>=1.7.4,<2
 PyJWT>=2.8,<3
 cryptography>=42,<47
+reportlab>=4.2,<5

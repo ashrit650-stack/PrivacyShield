@@ -16,8 +16,9 @@ export function SeverityTag({ severity }) {
     HIGH: 'border-orange-500/30 bg-orange-500/10 text-orange-300',
     MEDIUM: 'border-amber-500/30 bg-amber-500/10 text-amber-300',
     LOW: 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300',
+    INFORMATIONAL: 'border-sky-500/30 bg-sky-500/10 text-sky-300',
   }[severity] || 'border-slate-700 bg-slate-800 text-slate-300'
-  return <span className={`rounded-full border px-2.5 py-1 text-[9px] font-bold tracking-[0.12em] ${tone}`}>{severity}</span>
+  return <span className={`rounded-full border px-2.5 py-1 text-[9px] font-bold tracking-[0.12em] ${tone}`}>{severity === 'INFORMATIONAL' ? 'INFO' : severity}</span>
 }
 
 export function ResultActions({ result, reportName }) {
